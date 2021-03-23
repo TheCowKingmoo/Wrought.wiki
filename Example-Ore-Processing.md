@@ -1,1 +1,0 @@
-[[/wiki/ironprocessing.png]]
